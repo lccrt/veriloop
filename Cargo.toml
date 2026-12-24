@@ -1,0 +1,9 @@
+[package]
+name = "veriloop"
+version = "0.1.0"
+edition = "2024"
+description = "Rootless Linux-namespace RLVR sandbox and fail-closed verification harness"
+license = "MIT"
+
+[dependencies]
+nix = { version = "0.32.0", features = ["sched", "mount", "process", "signal", "fs", "user", "hostname"] }
