@@ -6,4 +6,4 @@ description = "Rootless Linux-namespace RLVR sandbox and fail-closed verificatio
 license = "MIT"
 
 [dependencies]
-nix = { version = "0.32.0", features = ["sched", "mount", "process", "signal", "fs", "user", "hostname"] }
+# nix = { version = "0.32.0", features = ["sched", "mount", "process", "signal", "fs", "user", "hostname"] }
